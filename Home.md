@@ -4,7 +4,8 @@
 run at : http://localhost:8080/
 
 demo1:
-`let headerList = [
+`javascript
+let headerList = [
     {
         key : 'title',
         value : "名称",
