@@ -1,10 +1,12 @@
 # 树型表格 treeTable
-`npm install`
-`npm start`
+```javascript
+npm install
+npm start
 run at : http://localhost:8080/
+```
 
 demo1:
-`javascript
+```javascript
 let headerList = [
     {
         key : 'title',
@@ -27,11 +29,11 @@ let headerList = [
     }
 ];
 <TreeTable headerList={headerList} dataSource={dataSource} />
-`
+```
 ![](http://zitk.net/img/111.png)
 
 demo2:
-`
+```javascript
 let headerList2 = [
     {
         key : 'id',
@@ -72,5 +74,5 @@ let headerList2 = [
     treeIndex={2}
     expandAll={true}
     dataSource={this.state.treeData} />
-`
+```
 ![](http://zitk.net/img/222.png)
