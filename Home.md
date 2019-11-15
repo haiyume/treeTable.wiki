@@ -6,6 +6,7 @@ run at : http://localhost:8080/
 ```
 
 demo1:
+![](http://zitk.net/img/111.png)
 ```javascript
 let headerList = [
     {
@@ -30,9 +31,10 @@ let headerList = [
 ];
 <TreeTable headerList={headerList} dataSource={dataSource} />
 ```
-![](http://zitk.net/img/111.png)
+
 
 demo2:
+![](http://zitk.net/img/222.png)
 ```javascript
 let headerList2 = [
     {
@@ -75,4 +77,3 @@ let headerList2 = [
     expandAll={true}
     dataSource={this.state.treeData} />
 ```
-![](http://zitk.net/img/222.png)
